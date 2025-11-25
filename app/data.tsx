@@ -5,6 +5,7 @@ import { ScrollView, StyleSheet, Text, TouchableOpacity, View, Alert, BackHandle
 import Popup from "../components/popup"; // adjust the path depending on your folder structure
 
 
+
 export default function DataScreen() { 
     const router = useRouter();
     const [showModal, setShowModal] = useState(false);
