@@ -21,7 +21,7 @@ export default function HomeScreen() {
     Hydration: ["Water Bottles", "Electrolyte Mix", "Ice Bags", "Cups"],
   };
   console.log("test");
-  console.log("eee");
+
   const lastUpdated = {
     Tape: "4:32pm 6/12/24",
     Hydration: "9:10am 5/22/24",
